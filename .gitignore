@@ -1,0 +1,7 @@
+# Local API keys — fcode stores provider keys here instead of the Keychain.
+.fcode-secrets.json
+
+# Build artifacts
+app/.build/
+app/build/
+.DS_Store
